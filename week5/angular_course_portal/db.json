@@ -1,0 +1,13 @@
+// Hands-On 8: db.json for json-server mock REST API
+{
+  "courses": [
+    { "id": 1, "title": "Angular Fundamentals", "description": "Learn core Angular concepts", "instructor": "Dr. Kumar", "durationHours": 40, "enrolled": false, "rating": 4.5 },
+    { "id": 2, "title": "Spring Boot Microservices", "description": "Build microservices with Spring Boot 3", "instructor": "Prof. Sharma", "durationHours": 50, "enrolled": true, "rating": 4.8 },
+    { "id": 3, "title": "Data Structures & Algorithms", "description": "Master DSA with Java", "instructor": "Dr. Patel", "durationHours": 60, "enrolled": false, "rating": 4.2 },
+    { "id": 4, "title": "PL/SQL Programming", "description": "Database programming with Oracle PL/SQL", "instructor": "Prof. Gupta", "durationHours": 30, "enrolled": true, "rating": 4.0 },
+    { "id": 5, "title": "DevOps & Docker", "description": "CI/CD pipelines and containerization", "instructor": "Dr. Singh", "durationHours": 35, "enrolled": false, "rating": 4.7 }
+  ],
+  "students": [
+    { "id": 1, "name": "Prakhar Wadhwani", "email": "prakhar@example.com", "enrolledCourses": [2, 4] }
+  ]
+}

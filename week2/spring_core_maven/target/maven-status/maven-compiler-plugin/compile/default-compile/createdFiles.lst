@@ -1,0 +1,4 @@
+com\cognizant\week2\SpringCoreApplication.class
+com\cognizant\week2\aspect\LoggingAspect.class
+com\cognizant\week2\repository\BookRepository.class
+com\cognizant\week2\service\BookService.class
